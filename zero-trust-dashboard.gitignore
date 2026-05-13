@@ -1,0 +1,132 @@
+# ==============================
+# Zero Trust Cybersecurity Monitoring Dashboard
+# Java Spring Boot + ReactJS + Vite
+# ==============================
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE / editor files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Java / Spring Boot / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+logs/
+spring.log
+
+# Maven local/generated files
+.mvn/timing.properties
+
+# Spring Boot environment-specific configs
+application-local.properties
+application-dev.properties
+application-prod.properties
+application-secret.properties
+
+# Environment variables and secrets
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# H2 / local database files
+*.db
+*.mv.db
+*.trace.db
+*.h2.db
+
+# MySQL / database dumps
+*.sql
+*.dump
+*.bak
+
+# React / Vite / Node
+node_modules/
+dist/
+build/
+.vite/
+.vite-cache/
+
+# npm / yarn / pnpm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Package manager cache
+.npm/
+.yarn/
+.pnpm-store/
+
+# Frontend environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+frontend/.env.test
+
+# Test and coverage outputs
+coverage/
+.nyc_output/
+junit/
+surefire-reports/
+failsafe-reports/
+
+# Docker / deployment local overrides
+docker-compose.override.yml
+*.pid
+
+# Security keys, certificates, and credentials
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+*.keystore
+secrets/
+keys/
+certs/
+jwt-secret.txt
+aws-credentials.txt
+credentials.json
+
+# AWS / cloud local config
+.aws/
+.elasticbeanstalk/
+serverless/.serverless/
+
+# Temporary/cache files
+tmp/
+temp/
+.cache/
+*.tmp
+*.swp
+*.swo
+
+# Exported reports / runtime outputs
+exports/
+reports/
+audit-logs.csv
+security-report.csv
+*.xlsx
+
+# Miscellaneous
+*.orig
+*.rej
